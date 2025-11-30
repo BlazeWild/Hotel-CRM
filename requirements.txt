@@ -1,0 +1,8 @@
+livekit-agents
+livekit-plugins-openai
+livekit-plugins-noise-cancellation
+requests
+python-dotenv
+pydantic-ai-slim[openai, mcp]
+livekit-agents[tavus]~=1.0
+livekit-agents[google]~=1.2 # i dont think this is needed
